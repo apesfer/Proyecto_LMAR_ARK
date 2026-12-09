@@ -1,35 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title>
+    <meta name="description"
+        content="Explora dinosaurios de la vida real y criaturas de ARK: dos mundos prehistóricos en una sola aventura.">
+    <meta name="theme-color" content="#11100d">
+    <title>Mundo de Dinosaurios | Realidad y ARK</title>
     <link rel="stylesheet" href="src/estilos.css">
 </head>
 
 <body>
-    <header>
-        <h1>DINOSAURIOS</h1>
-        <p></p>
-    </header>
-    <section>
-        <article>
-            <h2>Dinosaurios ARK</h2>
-            <img src="" alt="">
-            <button type="button"></button>
-        </article>
-        <article class="dinosReal">
-            <h2>DINOSAURIOS DE LA VIDA REAL</h2>
-            <img src="" alt="">
-            <p>Boton para hacceder a nuestra web, con la información de 200 dinosaurios de la vida real</p>
-            <button class="real" type="button"><a href="DinosReal.html">NUESTRA WEB</a></button>
-            <br>
-            <p>Boton para ir a la web de National Geographic sobre dinosaurios de la vida real</p>
-            <button class="geo" type="button"><a href="https://www.nationalgeographic.com.es/temas/dinosaurios" target="_blank">NATIONAL GEOGRAPHIC</a></button>
-        </article>
-    </section>
+    <a class="skip-link" href="#categorias">Saltar a las categorías</a>
 
+    <header class="site-header" id="top">
+        <a class="brand" href="index.html" aria-label="Mundo de Dinosaurios, inicio">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <span>Mundo de Dinosaurios</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a class="nav-link active" href="index.html" aria-current="page">Inicio</a>
+            <a class="nav-link" href="DinosReal.html">Dinosaurios Reales</a>
+            <a class="nav-link" href="DinosArk.html">Dinosaurios ARK</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <p class="eyebrow"><span aria-hidden="true"></span> DOS MUNDOS PREHISTÓRICOS</p>
+                <h1 id="hero-title">Mundo de <span>Dinosaurios</span></h1>
+                <p class="hero-subtitle">Un viaje por el pasado... y por el mundo de ARK.</p>
+                <p class="hero-description">
+                    Descubre y compara los dinosaurios que habitaron la Tierra con las increíbles criaturas de
+                    <em>ARK: Survival Evolved</em>.
+                </p>
+            </div>
+
+            <div class="category-grid" id="categorias">
+                <article class="world-card real-card">
+                    <div class="world-image">
+                        <img src="imagen/fondoDinosReales.jpg"
+                            alt="Dinosaurios de cuello largo en un bosque prehistórico" fetchpriority="high">
+                        <span class="image-label">EL REGISTRO FÓSIL</span>
+                    </div>
+                    <div class="world-copy">
+                        <p class="card-kicker">HISTORIA NATURAL</p>
+                        <h2>Dinosaurios Reales</h2>
+                        <p>Conoce más de 200 dinosaurios de la vida real y descubre a los habitantes de nuestro planeta
+                            prehistórico.</p>
+                        <div class="card-actions">
+                            <a class="button button-primary" href="DinosReal.html">
+                                Explorar colección <span aria-hidden="true">→</span>
+                            </a>
+                            <a class="button button-quiet"
+                                href="https://www.nationalgeographic.com.es/temas/dinosaurios" target="_blank"
+                                rel="noopener noreferrer">
+                                National Geographic <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="world-card ark-card">
+                    <div class="world-image">
+                        <img src="imagen/fondoDinosARK.jpg"
+                            alt="Superviviente rodeado de dinosaurios en el universo de ARK" loading="lazy"
+                            decoding="async">
+                        <span class="image-label">SOBREVIVE Y DOMINA</span>
+                    </div>
+                    <div class="world-copy">
+                        <p class="card-kicker">ARK: SURVIVAL EVOLVED</p>
+                        <h2>Dinosaurios de ARK</h2>
+                        <p>Explora dinosaurios, animales y criaturas del universo de ARK: descubre sus hábitats, dieta y
+                            posibilidades de doma.</p>
+                        <div class="card-actions">
+                            <a class="button button-primary" href="DinosArk.html">
+                                Ver criaturas <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <a class="scroll-cue" href="#encuentro">
+                <span aria-hidden="true">⌄</span>
+                <span>Descubre ambos mundos</span>
+            </a>
+        </section>
+
+        <section class="encounter" id="encuentro" aria-labelledby="encounter-title">
+            <div class="encounter-mark" aria-hidden="true">⚖</div>
+            <div class="encounter-copy">
+                <p class="eyebrow">DOS ERAS. UNA MISMA PASIÓN.</p>
+                <h2 id="encounter-title">¿Qué tienen en común? ¿En qué se diferencian?</h2>
+                <p>Viaja del mundo que conocemos a una aventura donde la supervivencia escribe las reglas.</p>
+            </div>
+            <div class="encounter-links">
+                <a href="DinosReal.html">El mundo real <span aria-hidden="true">→</span></a>
+                <a href="DinosArk.html">El mundo ARK <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="#top" aria-label="Volver al inicio">Mundo de Dinosaurios</a>
+        <p>Del registro fósil a los mundos de ARK.</p>
+    </footer>
 </body>
 
 </html>
